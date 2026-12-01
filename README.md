@@ -28,3 +28,7 @@ Run the tests with `cargo test --locked`.
 ## Current scope
 
 This generator writes declarations. It never loads libraries or validates a foreign implementation.
+
+## Input limits
+
+Standard input is limited to 1 MiB.
