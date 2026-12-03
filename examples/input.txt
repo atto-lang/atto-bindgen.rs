@@ -1,0 +1,2 @@
+counter_read u64 i64
+counter_reset - void
