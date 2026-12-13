@@ -99,7 +99,7 @@ mod tests {
     use super::*;
     #[test]
     fn example() {
-        assert_eq!(run(include_str!("../examples/input.txt"), &[]).unwrap(), "unsafe extern \"C\" {\n    #[link_name = \"counter_read\"]\n    pub fn wire_counter_read(arg0: u64) -> i64;\n    #[link_name = \"counter_reset\"]\n    pub fn wire_counter_reset();\n}\n");
+        assert_eq!(run(include_str!("../../examples/input.txt"), &[]).unwrap(), "unsafe extern \"C\" {\n    #[link_name = \"counter_read\"]\n    pub fn wire_counter_read(arg0: u64) -> i64;\n    #[link_name = \"counter_reset\"]\n    pub fn wire_counter_reset();\n}\n");
     }
     #[test]
     fn rejects_bad_input() {
